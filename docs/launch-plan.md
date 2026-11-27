@@ -174,3 +174,31 @@ Herz そのものの宣伝（SNSの投稿・動画・広告・紹介ページの
 - 曲のデータの出どころ：今は iTunes の試聴を解析している（Apple の返事はあいまいなまま）。アプリにすると Apple の審査で直接見られるので、MusicKit（Apple Music API）に寄せる案と、そのとき変わることを書き出す。
 - App Store の説明文・スクリーンショット（ジャケットを出さない画面）・プライバシーの表示（`/privacy.html` をもとに）・サポートページ（`/about.html`）の下書き。
 - Xcode で動く試作（シミュレーターで確認）。
+
+### ドメインを買わずに公開する（2026-11-28 社長の方針：まず無料の住所で出し、反応を見てから herz.fm を買う）
+
+Herz の作りと、公開に要るもの：
+- 画面：素の HTML/CSS/JS（`src/herz/web/`）。軽い。
+- 検索の裏の処理：FastAPI。文で探すたびに、CLAP（約800MB）と日本語→英語の翻訳モデル NLLB-600M（約2.4GB）を動かす。**メモリが 4〜5GB 要る**ので、Cloudflare Workers などの軽い無料枠では動かない。
+- データ：PostgreSQL に約14万〜22万曲の特徴量と埋め込み（手元の herz.db は 615MB）。公開する検索は読むだけなので、ファイル1つ（SQLite＋埋め込みの配列）にまとめて一緒に置ける。
+
+置き場所の案（どれも無料・ドメイン不要・https あり）：
+
+| 置くもの | おすすめ | 住所の例 | 無料の範囲・気をつけること |
+| --- | --- | --- | --- |
+| 画面・プライバシーポリシー・サポート | Cloudflare Pages（Sh23 のアカウント） | `herz-fm.pages.dev` | 帯域は無制限、ビルド月500回。お金はかからない |
+| 検索の裏の処理＋データ | Hugging Face Spaces（Docker・無料 CPU：2コア・16GB） | `（アカウント名）-herz.hf.space` | 48時間アクセスがないと眠り、最初の1回は起きるまで数分かかる。永続ディスクは有料（$5／月〜）なので、データはイメージに入れて読むだけにする。**新しいアカウント作成が要る（社長）** |
+| （代わりの案）検索の裏の処理 | Oracle Cloud Always Free（Ampere 4コア・24GB）＋ `（IP）.sslip.io` で https | `1-2-3-4.sslip.io` | 眠らないが、登録にクレジットカードの確認が要り、東京は空きがないことが多い。使わないと回収されることがある |
+
+- 画面（Pages）から `/api/*` を Pages Functions で Hugging Face に中継すれば、住所は `herz-fm.pages.dev` 1つにそろう。
+- 住所の空き（11/28 に確認）：`herz.pages.dev` は**取られている**（応答あり）。`herz-fm.pages.dev`・`herzfm.pages.dev`・`herz-music.pages.dev` は空いている（名前が引けない）。Pages は名前が重なると後ろに文字が足されるので、作るときに確かめる。
+- お金がかかりそうな所：Hugging Face の永続ディスク・GPU・眠らせない設定（使わない）、Oracle で Always Free の枠を超える形を選んだとき、Cloudflare Workers の有料プラン（不要）。**いまの案のままなら0円**。
+- Apple の規約の心配（iTunes の試聴の解析）は、公開しても変わらない。非商用・広告なしのまま、言われたらすぐ止められるようにしておく。
+
+iPhone アプリの審査に要るページを置く手順：
+1. `src/herz/web/privacy.html`（プライバシーポリシー）と `about.html`（運営者・お問い合わせ＝サポート）の【】を埋める。連絡先は `sh23works+herz@gmail.com`、ドメインを買ったら `contact@herz.fm`。
+2. 画面ごと Cloudflare Pages の `herz-fm` に出す（Sh23 の Cloudflare。`wrangler pages deploy src/herz/web`）。
+3. `https://herz-fm.pages.dev/privacy.html` と `https://herz-fm.pages.dev/about.html` が開くのを確かめる。
+4. App Store Connect の「プライバシーポリシーの URL」と「サポート URL」にこの2つを入れる（社長がアプリを登録するとき）。ドメインを買ったら差し替える。
+
+社長に要ること：Hugging Face のアカウント作成（Sh23 のメールで）、公開してよいかの OK。Cloudflare は Sh23 でログイン済みの前提（Pages の作成は無料）。
