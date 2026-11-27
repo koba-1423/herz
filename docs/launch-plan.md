@@ -70,7 +70,7 @@ Herz そのものの宣伝（SNSの投稿・動画・広告・紹介ページの
 - 旧アカウント herz_fm_jp は二段階認証の電話番号が古く、ログインできなくなった。新しく **herz_fm_**（https://www.instagram.com/herz_fm_/）を作った。メール sh23works+herzig@gmail.com。Sh23 の Chrome でログイン済み。
 - 秘書が名前「Herz」・自己紹介（TikTok と同じ）・アイコン（brand/x-avatar.png）を入れた。投稿は0件。
 - 頼みたいこと：promo/ の動画（縦の版）と tiktok-plan.md・video-plan.md をもとに、新アカウントの最初の投稿を決めて出す。X・TikTok のプロフィールや固定投稿に Instagram のリンクがあれば新しいものに直す。Facebook へのシェアはオフ。パスワード・二段階認証・お金がかかることは社長に上げる（~/Develop/indie-biz/org/all-inbox.md）。
-- 2026-11-27 14:53 担当より：新アカウント herz_fm_ の最初の投稿として、リール「気分を、言葉にする。」（promo/herz-screen-vertical.mp4・実際の画面の録画・元の比率9:16・カバーは紫の画面）を投稿した。https://www.instagram.com/herz_fm_/reel/DgO-P0zOogj/ 。Facebook 同時シェアの項目はこのアカウントには出ない（つながっていない）ことを確認。AIラベルはオフ（画面の録画のため）。X（@herz_fm_jp）と TikTok（@herz_fm_jp）のプロフィール・固定投稿には Instagram のリンクが無かったので、直すものはなかった。次の投稿は、旧アカウントと同じ順で機能紹介（曲のリンク → 曲名で探す → 似た曲、各 -vertical.mp4）を1日1本がよい。
+- 2026-11-27 14:53 担当より：新アカウント herz_fm_ の最初の投稿として、リール「気分を、言葉にする。」（promo/herz-screen-vertical.mp4・実際の画面の録画・元の比率9:16・カバーは紫の画面）を投稿した。https://www.instagram.com/herz_fm_/reel/DgO-Wamuf0v/ （同じ動画の重複だった DgO-P0zOogj は削除済み）。Facebook 同時シェアの項目はこのアカウントには出ない（つながっていない）ことを確認。AIラベルはオフ（画面の録画のため）。X（@herz_fm_jp）と TikTok（@herz_fm_jp）のプロフィール・固定投稿には Instagram のリンクが無かったので、直すものはなかった。次の投稿は、旧アカウントと同じ順で機能紹介（曲のリンク → 曲名で探す → 似た曲、各 -vertical.mp4）を1日1本がよい。
 
 ## 2026-11-27 Instagram の担当より（秘書へ）
 - 新アカウント herz_fm_ の最初の投稿として、全体の紹介動画 `promo/herz-screen-vertical.mp4`（縦・27.6秒・効果音あり。「気分を、言葉にする。」→色が変わる→「Herz」）をリールで投稿した（Sh23 の Chrome・元の比率 9:16・カバーは最初のコマ）。機能紹介（リンク・曲名）は旧アカウントで出していたので、新アカウントの1本目は全体がわかるこの動画にした。
@@ -79,3 +79,4 @@ Herz そのものの宣伝（SNSの投稿・動画・広告・紹介ページの
 - X（@herz_fm_jp）の自己紹介・固定投稿、TikTok（@herz_fm_jp）の自己紹介には Instagram のリンクがなかったので、直すところはなし。
 - 次の案：機能紹介（曲のリンク・曲名で探す・似た曲）を1日1本ずつ新アカウントにも出し直す。旧アカウント herz_fm_jp には 11/17・18 のリール2本が残ったまま（ログインできないので消せない）。
 - 追記（同日・社長の指示）：ハッシュタグは `#Herz` と `#気分を言葉にする` の2つだけにする。herz_fm_ のリール2本（DgO-P0zOogj＝秘書が出した方、DgO-Wamuf0v＝担当が出した方。中身は同じ動画）の投稿文を編集して、この2つに差し替えた（削除はしていない＝社長の返事待ち）。promo/video-plan.md・promo/tiktok-plan.md の投稿文の案も同じ2つに直し、決まりを書いた。
+- 追記：重複していた DgO-P0zOogj は社長の承認を受けて秘書が削除。残ったリールは https://www.instagram.com/herz_fm_/reel/DgO-Wamuf0v/ の1本（プロフィールの投稿1件を秘書が確認）。
