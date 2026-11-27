@@ -91,11 +91,11 @@ Herz そのものの宣伝（SNSの投稿・動画・広告・紹介ページの
 
 | 日 | 回 | 動画（縦・効果音あり） | 投稿文（下の2行＋ハッシュタグ2つ） |
 | --- | --- | --- | --- |
-| 11/28（金） | 曲のリンクから探す | `promo/herz-feature-link-vertical.mp4`（21.8秒） | 好きな曲のリンクを貼るだけで、雰囲気の近い曲が並ぶ。／Apple Music・Spotify・YouTube に対応。 |
-| 11/29（土） | 曲名で探す | `promo/herz-feature-song-vertical.mp4`（21.5秒） | 「あの曲みたいな曲」を、曲名から。／音が似ている順に並ぶので、知らなかった曲に出会えます。 |
-| 11/30（日） | 似た曲をたどる | `promo/herz-feature-similar-vertical.mp4`（18.3秒） | 気になった曲の「似た曲」を押すと、そこからまた探せる。／似た曲の、似た曲へ。音でつながっていきます。 |
-| 12/1（月） | 気分を打つと「その色」になる | `promo/herz-tiktok-mood-color.mp4`（16.9秒。TikTok 案1） | tiktok-plan.md 案1の文（ハッシュタグは2つ） |
-| 12/2（火） | 曲名わからないけど「こういう曲」 | `promo/herz-tiktok-no-title.mp4`（16.0秒。TikTok 案2） | tiktok-plan.md 案2の文（ハッシュタグは2つ） |
+| 11/28（土） | 曲のリンクから探す | `promo/herz-feature-link-vertical.mp4`（21.8秒） | 好きな曲のリンクを貼るだけで、雰囲気の近い曲が並ぶ。／Apple Music・Spotify・YouTube に対応。 |
+| 11/29（日） | 曲名で探す | `promo/herz-feature-song-vertical.mp4`（21.5秒） | 「あの曲みたいな曲」を、曲名から。／音が似ている順に並ぶので、知らなかった曲に出会えます。 |
+| 11/30（月） | 似た曲をたどる | `promo/herz-feature-similar-vertical.mp4`（18.3秒） | 気になった曲の「似た曲」を押すと、そこからまた探せる。／似た曲の、似た曲へ。音でつながっていきます。 |
+| 12/1（火） | 気分を打つと「その色」になる | `promo/herz-tiktok-mood-color.mp4`（16.9秒。TikTok 案1） | tiktok-plan.md 案1の文（ハッシュタグは2つ） |
+| 12/2（水） | 曲名わからないけど「こういう曲」 | `promo/herz-tiktok-no-title.mp4`（16.0秒。TikTok 案2） | tiktok-plan.md 案2の文（ハッシュタグは2つ） |
 
 - カバーは最初のコマ（黒に一言コピー）のまま。
 - 12/3 からは、まだ動画がない回になる。作る順の案：「好みを知る」（feature-list.md の5。ジャケットと曲名を線と色の面にする CSS が要る）→ TikTok 案4「この色、どんな気分？」クイズ（案1の録画の並べ替えで作れる）→ 案5「同じ『夜』でも」。作るかどうかは社長に聞く。
