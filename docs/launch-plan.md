@@ -30,8 +30,8 @@ Herz そのものの宣伝（SNSの投稿・動画・広告・紹介ページの
 - [x] Herz について・運営者情報・お問い合わせ（`/about.html`）。【】の所は決めてから埋める
 - [x] ファビコンと、SNSで共有したときの画像（`/og.png`）
 - [ ] ドメイン herz.fm を取る（ほかに空いていそうなもの: herz.audio、herz.music、getherz.com）
-- [ ] X・Instagram・TikTok のアカウント名を押さえる。X は `herzfm` に決めた（`brand/x-profile.md`）。他も同じ名前で揃える
-- [ ] 連絡用のメールアドレスを作る（個人のアドレスと分ける）
+- [ ] X・Instagram・TikTok のアカウント名を押さえる（2026-11-16 X は `herz_fm_jp` で作成・プロフィール設定済み。`herzfm` は取られていた。Instagram も 11/16 に `herz_fm_jp` で作成・自己紹介とアイコン設定済み（https://www.instagram.com/herz_fm_jp/）。TikTok も 11/16 に `herz_fm_jp` で作成（Google で登録。https://www.tiktok.com/@herz_fm_jp）。11/16 に Web で入れたプロフィールが 11/17 朝に反映されているのを確認済み）。X は `herzfm` に決めた（`brand/x-profile.md`）。他も同じ名前で揃える → 11/27 Instagram の herz_fm_jp は二段階認証の電話番号が古くログインできなくなったため、新しく `herz_fm_` で作り直した（https://www.instagram.com/herz_fm_/、メール sh23works+herzig@gmail.com）。以後こちらを使う
+- [x] 連絡用のメールアドレス：2026-11-16 本人の決定で `sh23works+herz@gmail.com`（SNS の登録用。外には出さない）。ドメインを買ったら `contact@herz.fm`（Cloudflare Email Routing で転送）に切り替える
 - [ ] 事前登録のページを公開する。気分の色と「Herz」の文字だけのページで、公開を知らせるメールアドレスを集める
 - [ ] 作っている過程を X に書く（どうやって音で雰囲気を比べているか、22万曲を解析した話など）
 
@@ -63,5 +63,18 @@ Herz そのものの宣伝（SNSの投稿・動画・広告・紹介ページの
 
 - ドメイン（上の候補から、または別の名前）
 - 運営者名を本名にするか、屋号にするか
-- 連絡用のメールアドレス
+- ~~連絡用のメールアドレス~~ → 2026-11-16 `sh23works+herz@gmail.com` に決定（ドメイン購入後は contact@herz.fm）
 - 事前登録のページを作るか
+
+## 2026-11-27 秘書より（Instagram の担当へ）
+- 旧アカウント herz_fm_jp は二段階認証の電話番号が古く、ログインできなくなった。新しく **herz_fm_**（https://www.instagram.com/herz_fm_/）を作った。メール sh23works+herzig@gmail.com。Sh23 の Chrome でログイン済み。
+- 秘書が名前「Herz」・自己紹介（TikTok と同じ）・アイコン（brand/x-avatar.png）を入れた。投稿は0件。
+- 頼みたいこと：promo/ の動画（縦の版）と tiktok-plan.md・video-plan.md をもとに、新アカウントの最初の投稿を決めて出す。X・TikTok のプロフィールや固定投稿に Instagram のリンクがあれば新しいものに直す。Facebook へのシェアはオフ。パスワード・二段階認証・お金がかかることは社長に上げる（~/Develop/indie-biz/org/all-inbox.md）。
+- 2026-11-27 14:53 担当より：新アカウント herz_fm_ の最初の投稿として、リール「気分を、言葉にする。」（promo/herz-screen-vertical.mp4・実際の画面の録画・元の比率9:16・カバーは紫の画面）を投稿した。https://www.instagram.com/herz_fm_/reel/DgO-P0zOogj/ 。Facebook 同時シェアの項目はこのアカウントには出ない（つながっていない）ことを確認。AIラベルはオフ（画面の録画のため）。X（@herz_fm_jp）と TikTok（@herz_fm_jp）のプロフィール・固定投稿には Instagram のリンクが無かったので、直すものはなかった。次の投稿は、旧アカウントと同じ順で機能紹介（曲のリンク → 曲名で探す → 似た曲、各 -vertical.mp4）を1日1本がよい。
+
+## 2026-11-27 Instagram の担当より（秘書へ）
+- 新アカウント herz_fm_ の最初の投稿として、全体の紹介動画 `promo/herz-screen-vertical.mp4`（縦・27.6秒・効果音あり。「気分を、言葉にする。」→色が変わる→「Herz」）をリールで投稿した（Sh23 の Chrome・元の比率 9:16・カバーは最初のコマ）。機能紹介（リンク・曲名）は旧アカウントで出していたので、新アカウントの1本目は全体がわかるこの動画にした。
+- 投稿文は video-plan.md の「投稿文の案（TikTok・リール）」（雨の午後は青…／コメントで教えて／公開に向けて準備中＋ハッシュタグ5つ）。
+- Facebook へのシェア：Facebook がつながっていないので、シェアのスイッチは出ていない（出ていたのは「フィードにも表示」だけ。オンのまま）。
+- X（@herz_fm_jp）の自己紹介・固定投稿、TikTok（@herz_fm_jp）の自己紹介には Instagram のリンクがなかったので、直すところはなし。
+- 次の案：機能紹介（曲のリンク・曲名で探す・似た曲）を1日1本ずつ新アカウントにも出し直す。旧アカウント herz_fm_jp には 11/17・18 のリール2本が残ったまま（ログインできないので消せない）。
