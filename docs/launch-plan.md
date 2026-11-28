@@ -227,3 +227,6 @@ iPhone アプリの審査に要るページを置く手順：
   - TikTok：自己紹介に `herz-fm.pages.dev`（リンクの欄はフォロワーが増えるまで出ないので、文で書く）。
   - どれも、公開したあとに社長の OK をもらってから書き換える。
 - 2026-11-28 社長の方針（秘書経由）：置き場所は Hugging Face に決定。アカウント作成までのつなぎに、検索を Mac で動かし、quick tunnel で中継する（`deploy/run_mac.sh`。手順は deploy/README.md の 2b）。中継先は Pages の環境変数 HERZ_API_ORIGIN で、Hugging Face に移るときは `sh deploy/deploy_pages.sh （Space の住所）` で出し直すだけ。止まったときの文言は手元で確かめた。cloudflared は Homebrew がないので公式のリリース（sha256 一致を確認）から取ったが、`~/.local/bin` に置く操作が自動の安全確認で止められたので、社長の OK 待ち。
+- **2026-11-28 公開した**（社長がこのセッションで直接「cloudflared を入れて公開して」）。https://herz-fm.pages.dev/ （Cloudflare Pages・Sh23 のアカウント・無料）。検索はこの Mac で動かし、quick tunnel で中継している（ターミナルのタブ「Herz 公開中（Mac）」で `deploy/run_mac.sh`）。公開した住所で、画面・/privacy・/about・検索（日本語の文で約1.8秒）を確かめ、管理の API（/ingest）が閉じているのも確かめた。cloudflared は公式のリリース 2026.11.2（sha256 一致）を `~/.local/bin` に置いた。
+  - Mac がスリープ・再起動・ターミナルを閉じると検索は止まる（画面は開き、「いま検索のサーバーが休んでいます…」と出る）。戻すときは `DEPLOY=1 CLOUDFLARED=$HOME/.local/bin/cloudflared sh deploy/run_mac.sh`（住所が変わるので Pages も出し直す）。
+  - 次：社長が Hugging Face のアカウントを作ったら、deploy/README.md の 3・4 で切り替える。3つの SNS のプロフィールのリンクは、上の案で、社長の OK をもらってから書き換える。index.html の og:url・og:image を https://herz-fm.pages.dev/ の絶対 URL にする。
