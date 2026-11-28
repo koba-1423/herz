@@ -231,3 +231,6 @@ iPhone アプリの審査に要るページを置く手順：
 - **2026-11-28 公開した**（社長がこのセッションで直接「cloudflared を入れて公開して」）。https://herz-fm.pages.dev/ （Cloudflare Pages・Sh23 のアカウント・無料）。検索はこの Mac で動かし、quick tunnel で中継している（ターミナルのタブ「Herz 公開中（Mac）」で `deploy/run_mac.sh`）。公開した住所で、画面・/privacy・/about・検索（日本語の文で約1.8秒）を確かめ、管理の API（/ingest）が閉じているのも確かめた。cloudflared は公式のリリース 2026.11.2（sha256 一致）を `~/.local/bin` に置いた。
   - Mac がスリープ・再起動・ターミナルを閉じると検索は止まる（画面は開き、「いま検索のサーバーが休んでいます…」と出る）。戻すときは `DEPLOY=1 CLOUDFLARED=$HOME/.local/bin/cloudflared sh deploy/run_mac.sh`（住所が変わるので Pages も出し直す）。
   - 次：社長が Hugging Face のアカウントを作ったら、deploy/README.md の 3・4 で切り替える。3つの SNS のプロフィールのリンクは、上の案で、社長の OK をもらってから書き換える。index.html の og:url・og:image を https://herz-fm.pages.dev/ の絶対 URL にする。
+- **2026-11-29 コンセプトを「見つかる。そして、広がる。」に決めた**（社長がこのセッションで直接選んだ）。11/28 の仮の言葉「あなたの探したい音楽が、見つかる。」から差し替え。探していた曲が見つかり、そこからまだ知らない好きな曲へ広がる、という意味。
+  - 直した場所：画面のタイトル・見出し・説明、og:title・og:description、OG 画像の下の言葉、紹介ページ（/about）、ホーム画面に追加したときの名前（manifest）。11/28 にホーム画面に追加できるようにした（PWA）。予約投稿のキャプションには「▶ herz-fm.pages.dev で無料で使えます」を入れてある（コピーそのものは入れていない）。
+  - まだ：Instagram・X・TikTok のプロフィール（説明文とリンク）。Instagram の説明文は 11/28 に書き換えの途中で止まり、保存されたかどうかわからない。
