@@ -91,7 +91,7 @@ Herz そのものの宣伝（SNSの投稿・動画・広告・紹介ページの
 
 | 日 | 回 | 動画（縦・効果音あり） | 投稿文（下の2行＋ハッシュタグ2つ） |
 | --- | --- | --- | --- |
-| 11/28（土） | 曲のリンクから探す | `promo/herz-feature-link-vertical.mp4`（21.8秒） | 好きな曲のリンクを貼るだけで、雰囲気の近い曲が並ぶ。／Apple Music・Spotify・YouTube に対応。 |
+| 11/28（土） | 曲のリンクから探す | `promo/herz-feature-link-vertical.mp4`（21.8秒） | 好きな曲のリンクを貼るだけで、雰囲気の近い曲が並ぶ。／Apple Music・Spotify・YouTube に対応。 | 済み（Instagram 19:10・https://www.instagram.com/herz_fm_/reel/DgSAfi7uFjE/ ／X 19:12・https://x.com/herz_fm_jp/status/2126620156537524481） |
 | 11/29（日） | 曲名で探す | `promo/herz-feature-song-vertical.mp4`（21.5秒） | 「あの曲みたいな曲」を、曲名から。／音が似ている順に並ぶので、知らなかった曲に出会えます。 |
 | 11/30（月） | 似た曲をたどる | `promo/herz-feature-similar-vertical.mp4`（18.3秒） | 気になった曲の「似た曲」を押すと、そこからまた探せる。／似た曲の、似た曲へ。音でつながっていきます。 |
 | 12/1（火） | 気分を打つと「その色」になる | `promo/herz-tiktok-mood-color.mp4`（16.9秒。TikTok 案1） | tiktok-plan.md 案1の文（ハッシュタグは2つ） |
@@ -144,6 +144,7 @@ Herz そのものの宣伝（SNSの投稿・動画・広告・紹介ページの
 | 日時 | Instagram herz_fm_ フォロワー／リール再生（合計） | X @herz_fm_jp フォロワー／最新ポストの表示 | TikTok @herz_fm_jp フォロワー／いいね | メモ |
 | --- | --- | --- | --- | --- |
 | 11/28 0時 | 未確認（11/28 にプロアカウント化） | 0／— | 0／0 | 出発点 |
+| 11/28 19:13 | 0／0（リール2本とも再生0） | 0／前日（11/27）のポストはなし。直近の 11/19 は 15 | 0／0 | 11/28「曲のリンクから探す」を Instagram と X に投稿した直後。TikTok の自己紹介は新しい文に変わっていた |
 
 打ち手（お金はかからない。ハッシュタグは #Herz #気分を言葉にする の2つだけ）：
 
