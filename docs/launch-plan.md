@@ -91,7 +91,7 @@ Herz そのものの宣伝（SNSの投稿・動画・広告・紹介ページの
 
 | 日 | 回 | 動画（縦・効果音あり） | 投稿文（下の2行＋ハッシュタグ2つ） |
 | --- | --- | --- | --- |
-| 11/28（土） | 曲のリンクから探す | `promo/herz-feature-link-vertical.mp4`（21.8秒） | 好きな曲のリンクを貼るだけで、雰囲気の近い曲が並ぶ。／Apple Music・Spotify・YouTube に対応。 | 済み（Instagram 19:10・https://www.instagram.com/herz_fm_/reel/DgSAfi7uFjE/ ／X 19:12・https://x.com/herz_fm_jp/status/2126620156537524481） |
+| 11/28（土） | 曲のリンクから探す | `promo/herz-feature-link-vertical.mp4`（21.8秒） | 好きな曲のリンクを貼るだけで、雰囲気の近い曲が並ぶ。／Apple Music・Spotify・YouTube に対応。 | 済み（Instagram 19:10・https://www.instagram.com/herz_fm_/reel/DgSAfi7uFjE/ ／X 19:12・https://x.com/herz_fm_jp/status/2126620156537524481）／TikTok 済み（20:22・https://www.tiktok.com/@herz_fm_jp/video/7713181163224878343・審査が終わり「誰でも」で公開を確認） |
 | 11/29（日） | 曲名で探す | `promo/herz-feature-song-vertical.mp4`（21.5秒） | 「あの曲みたいな曲」を、曲名から。／音が似ている順に並ぶので、知らなかった曲に出会えます。 |
 | 11/30（月） | 似た曲をたどる | `promo/herz-feature-similar-vertical.mp4`（18.3秒） | 気になった曲の「似た曲」を押すと、そこからまた探せる。／似た曲の、似た曲へ。音でつながっていきます。 |
 | 12/1（火） | 気分を打つと「その色」になる | `promo/herz-tiktok-mood-color.mp4`（16.9秒。TikTok 案1） | tiktok-plan.md 案1の文（ハッシュタグは2つ） |
