@@ -30,3 +30,4 @@ wheels/
 deploy/space/build/
 deploy/pages/dist/
 deploy/pages/.wrangler/
+deploy/.run/

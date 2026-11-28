@@ -226,3 +226,4 @@ iPhone アプリの審査に要るページを置く手順：
   - X：ウェブサイトの欄を `herz-fm.pages.dev` に（今は Instagram）。自己紹介の Instagram は文中に残す。固定投稿の「公開に向けて準備中です」を、公開のお知らせの投稿に差し替える。
   - TikTok：自己紹介に `herz-fm.pages.dev`（リンクの欄はフォロワーが増えるまで出ないので、文で書く）。
   - どれも、公開したあとに社長の OK をもらってから書き換える。
+- 2026-11-28 社長の方針（秘書経由）：置き場所は Hugging Face に決定。アカウント作成までのつなぎに、検索を Mac で動かし、quick tunnel で中継する（`deploy/run_mac.sh`。手順は deploy/README.md の 2b）。中継先は Pages の環境変数 HERZ_API_ORIGIN で、Hugging Face に移るときは `sh deploy/deploy_pages.sh （Space の住所）` で出し直すだけ。止まったときの文言は手元で確かめた。cloudflared は Homebrew がないので公式のリリース（sha256 一致を確認）から取ったが、`~/.local/bin` に置く操作が自動の安全確認で止められたので、社長の OK 待ち。

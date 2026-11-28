@@ -3,6 +3,10 @@
 // 中継先は Pages の環境変数 HERZ_API_ORIGIN（例：https://xxxx-herz.hf.space）。
 const API_PATH = /^\/(search|taste|health)(\/|$)|^\/(catalog|library)\//;
 
+// 裏の処理が止まっている（Mac で動かしているときは Mac が止まった・Space は眠っている）ときの文言
+const STOPPED =
+  "いま検索のサーバーが休んでいます。1〜2分おいて、もう一度お試しください。続くときは、しばらくしてから開き直してください。";
+
 function jsonError(status, detail) {
   return new Response(JSON.stringify({ detail }), {
     status,
@@ -32,12 +36,12 @@ export default {
         redirect: "manual",
       });
     } catch {
-      return jsonError(502, "検索のサーバーにつながりませんでした。少しおいてもう一度お試しください。");
+      return jsonError(502, STOPPED);
     }
-    // Space が眠っていると、起きるまでのあいだ HTML の案内や 503 が返る
+    // Space が眠っている・トンネルが切れていると、JSON ではなく HTML の案内や 5xx が返る
     const type = response.headers.get("content-type") || "";
     if (!type.includes("application/json") && response.status !== 204) {
-      return jsonError(503, "検索のサーバーを起こしています。1〜2分おいて、もう一度お試しください。");
+      return jsonError(503, STOPPED);
     }
     return response;
   },

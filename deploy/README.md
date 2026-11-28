@@ -34,6 +34,14 @@ cd deploy/pages && npx wrangler@4 pages dev dist --port 8788 --binding HERZ_API_
 
 http://localhost:8788/ で検索できればよい（2026-11-28 に確認：日本語の文で約2秒、メモリ約2.7GB、/ingest は閉じている）。
 
+## 2b. つなぎ：検索をこの Mac で動かす（Hugging Face のアカウントができるまで）
+
+2026-11-28 社長の方針（秘書経由）：Hugging Face に決めたが、アカウント作成は社長が Mac に戻ってから。それまでは Mac で動かし、Cloudflare の quick tunnel（`*.trycloudflare.com`・無料・アカウント不要）で外につなぐ。
+
+1. cloudflared を入れる（Homebrew がないので、公式の https://github.com/cloudflare/cloudflared/releases の `cloudflared-darwin-arm64.tgz` を取り、リリースノートの sha256 と照らして `~/.local/bin` に置く）。
+2. Mac を電源につなぎ、ターミナルで `DEPLOY=1 sh deploy/run_mac.sh`。検索の裏の処理を起こし、caffeinate でスリープを止め、トンネルの住所（起動のたびに変わる）で Pages を出し直す。
+3. 止めると、画面の検索は「いま検索のサーバーが休んでいます。1〜2分おいて、もう一度お試しください。…」と出る（2026-11-28 に手元で確認）。もう一度 2 をすれば戻る。
+
 ## 3. Hugging Face Space に出す（社長のアカウントが要る）
 
 1. 社長が Hugging Face のアカウントを作る（Sh23 のメール）。無料のまま。
@@ -44,8 +52,8 @@ http://localhost:8788/ で検索できればよい（2026-11-28 に確認：日�
 
 ## 4. Cloudflare Pages に出す（Sh23 のアカウント・wrangler でログイン済み）
 
-1. `deploy/pages/wrangler.toml` の `HERZ_API_ORIGIN` に Space の住所を入れる。
-2. `sh deploy/build_pages.sh && cd deploy/pages && npx wrangler@4 pages deploy`（初回はプロジェクト `herz-fm` を作るか聞かれる。本番のブランチは main）。
+1. `sh deploy/deploy_pages.sh https://（アカウント名）-herz.hf.space`（中継先を Space に替えて出し直す。プロジェクト `herz-fm` がなければ作る。本番のブランチは main）。
+2. Mac のつなぎ（`deploy/run_mac.sh`）は Ctrl+C で止める。
 3. `https://herz-fm.pages.dev/`・`/privacy`・`/about` が開き、検索ができるのを確かめる。
 
 ## 止めるとき（Apple から言われたときなど）
