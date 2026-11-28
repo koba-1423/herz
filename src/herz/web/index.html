@@ -3,15 +3,24 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Herz — 気分の色で、曲を選ぶ。</title>
-    <meta name="description" content="気分を言葉で書くか、好きな曲やそのリンクを入れると、雰囲気の近い曲が見つかる音楽検索。" />
+    <title>Herz — あなたの探したい音楽が、見つかる。</title>
+    <meta name="description" content="聴きたい曲を言葉で書いても、曲名やリンクを入れても。あなたの探したい音楽が見つかる音楽検索。" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <!-- TODO(公開前): ドメインが決まったら og:url と og:image を絶対URLにする -->
+    <!-- ホーム画面に追加すると、アプリのように開く（PWA） -->
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Herz" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="theme-color" content="#7b4fb8" />
+    <!-- ドメインを買ったら og:url と og:image を新しい住所にする -->
+    <meta property="og:url" content="https://herz-fm.pages.dev/" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Herz" />
-    <meta property="og:title" content="Herz — 気分の色で、曲を選ぶ。" />
-    <meta property="og:description" content="気分を言葉で書くか、好きな曲やそのリンクを入れると、雰囲気の近い曲が見つかる音楽検索。" />
-    <meta property="og:image" content="/og.png" />
+    <meta property="og:title" content="Herz — あなたの探したい音楽が、見つかる。" />
+    <meta property="og:description" content="聴きたい曲を言葉で書いても、曲名やリンクを入れても。あなたの探したい音楽が見つかる音楽検索。" />
+    <meta property="og:image" content="https://herz-fm.pages.dev/og.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="stylesheet" href="/styles.css" />
     <script type="module" src="/app.js"></script>
@@ -39,14 +48,14 @@
         <section class="search" id="panel-search" role="tabpanel" aria-labelledby="tab-search">
           <div class="mood-column">
             <h1 class="logo">Herz</h1>
-            <p class="tagline">気分の色で、曲を選ぶ。</p>
+            <p class="tagline">あなたの探したい音楽が、見つかる。</p>
             <ul class="moods" id="moods" aria-label="探し方の一覧"></ul>
             <button type="button" class="reset-searches" id="reset-searches">最初の一覧に戻す</button>
 
             <form id="search-form" class="search-form">
               <fieldset class="kind-switch">
                 <legend class="visually-hidden">何で探すか</legend>
-                <label><input type="radio" name="kind" value="vibe" checked /><span>雰囲気で</span></label>
+                <label><input type="radio" name="kind" value="vibe" checked /><span>言葉で</span></label>
                 <label><input type="radio" name="kind" value="song" /><span>曲名で</span></label>
               </fieldset>
               <label for="text" class="visually-hidden">検索する言葉</label>
@@ -55,7 +64,7 @@
                   id="text"
                   name="text"
                   type="search"
-                  placeholder="雰囲気を言葉で書く、または曲のURL"
+                  placeholder="聴きたい曲を言葉で書く、または曲のURL"
                   autocomplete="off"
                   maxlength="1000"
                 />

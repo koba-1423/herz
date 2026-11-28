@@ -13,7 +13,7 @@ const DEFAULT_SEARCHES = [
   { id: "youtube", kind: "link", name: "YouTube のリンクから", query: "https://www.youtube.com/watch?v=x8VYWazR5mE" },
 ];
 
-const KIND_LABELS = { vibe: "雰囲気", song: "曲名", link: "リンク" };
+const KIND_LABELS = { vibe: "言葉", song: "曲名", link: "リンク" };
 
 const RANGE_FIELDS = ["tempo_bpm", "energy", "acousticness"];
 
@@ -261,7 +261,7 @@ function setKind(kind) {
 
 function syncPlaceholder() {
   elements.text.placeholder =
-    selectedKind() === "song" ? "曲名・アーティスト名、または曲のURL" : "雰囲気を言葉で書く、または曲のURL";
+    selectedKind() === "song" ? "曲名・アーティスト名、または曲のURL" : "聴きたい曲を言葉で書く、または曲のURL";
 }
 
 function searchButton(item) {
