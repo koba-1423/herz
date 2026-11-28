@@ -22,6 +22,9 @@ class Settings(BaseSettings):
     rate_limit_heavy_per_minute: int = 10
     # Cloudflare の後ろで動かすときだけ true にし、CF-Connecting-IP ヘッダーのIPアドレスで数える
     trust_proxy_headers: bool = False
+    # 本当の相手のIPアドレスが入るヘッダー。Cloudflare Pages から Hugging Face へ中継するときは、
+    # 中継役が付ける x-herz-client-ip にする（Cloudflare の外へ出ると CF-Connecting-IP は残らないため）
+    client_ip_header: str = "cf-connecting-ip"
 
     # 自然文検索用のCLAPモデル。空文字にすると埋め込みの算出・自然文検索を無効化する
     clap_model: str = "laion/larger_clap_general"

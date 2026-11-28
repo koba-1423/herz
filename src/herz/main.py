@@ -55,7 +55,10 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     app.state.embedding_indexes = {}
     if settings.rate_limit_per_minute > 0:
         limiter = RateLimiter(
-            settings.rate_limit_per_minute, settings.rate_limit_heavy_per_minute, settings.trust_proxy_headers
+            settings.rate_limit_per_minute,
+            settings.rate_limit_heavy_per_minute,
+            settings.trust_proxy_headers,
+            settings.client_ip_header,
         )
         app.middleware("http")(limiter)
     app.include_router(health.router)

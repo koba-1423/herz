@@ -18,16 +18,23 @@ class RateLimiter:
     サーバー1台・プロセス1つで動かす前提で、回数はメモリに持つ（再起動で消える）。
     """
 
-    def __init__(self, per_minute: int, heavy_per_minute: int, trust_proxy_headers: bool = False) -> None:
+    def __init__(
+        self,
+        per_minute: int,
+        heavy_per_minute: int,
+        trust_proxy_headers: bool = False,
+        client_ip_header: str = "cf-connecting-ip",
+    ) -> None:
         self.per_minute = per_minute
         self.heavy_per_minute = heavy_per_minute
         self.trust_proxy_headers = trust_proxy_headers
+        self.client_ip_header = client_ip_header
         self._hits: defaultdict[tuple[str, bool], deque[float]] = defaultdict(deque)
 
     def client_ip(self, request: Request) -> str:
         # Cloudflare を通すと、本当の相手のIPアドレスはこのヘッダーにしか入らない。
         # 直接つながるサーバーでは誰でも書き換えられるので、Cloudflare の後ろにあるときだけ信じる
-        if self.trust_proxy_headers and (forwarded := request.headers.get("cf-connecting-ip")):
+        if self.trust_proxy_headers and (forwarded := request.headers.get(self.client_ip_header)):
             return forwarded
         return request.client.host if request.client else "unknown"
 

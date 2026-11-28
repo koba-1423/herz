@@ -27,3 +27,6 @@ wheels/
 *.db-shm
 *.db-wal
 *.log
+deploy/space/build/
+deploy/pages/dist/
+deploy/pages/.wrangler/

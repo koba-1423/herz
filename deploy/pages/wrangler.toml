@@ -1,0 +1,8 @@
+# Cloudflare Pages（Sh23 のアカウント・無料）の設定。出し方は deploy/README.md。
+name = "herz-fm"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-11-01"
+
+[vars]
+# Hugging Face Space の住所が決まったら入れる（社長のアカウント作成のあと）
+HERZ_API_ORIGIN = ""

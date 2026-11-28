@@ -34,3 +34,18 @@ def test_search_api_returns_429_but_pages_are_not_counted() -> None:
 def test_limiter_is_off_by_default() -> None:
     assert not create_app().user_middleware
     assert create_app(Settings(rate_limit_per_minute=30)).user_middleware
+
+
+def test_client_ip_header_can_be_changed_for_the_pages_proxy() -> None:
+    app = FastAPI()
+    app.middleware("http")(
+        RateLimiter(
+            per_minute=1, heavy_per_minute=1, trust_proxy_headers=True, client_ip_header="x-herz-client-ip"
+        )
+    )
+    app.post("/search")(lambda: {"ok": True})
+    client = TestClient(app)
+
+    assert client.post("/search", headers={"x-herz-client-ip": "1.1.1.1"}).status_code == 200
+    assert client.post("/search", headers={"x-herz-client-ip": "2.2.2.2"}).status_code == 200
+    assert client.post("/search", headers={"x-herz-client-ip": "1.1.1.1"}).status_code == 429
