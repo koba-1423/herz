@@ -236,3 +236,4 @@ iPhone アプリの審査に要るページを置く手順：
   - まだ：Instagram・X・TikTok のプロフィール（説明文とリンク）。Instagram の説明文は 11/28 に書き換えの途中で止まり、保存されたかどうかわからない。
   - 11/29 0時ごろ、Sh23 の Chrome で見たら Instagram・X・TikTok の3つともログインが切れていた（X は別のアカウントだけ）。社長にログインし直しを頼んだ（all-inbox）。
 - **2026-11-29 Hugging Face**：社長がアカウント `sh23works` を作り、書き込みの token で `hf auth login` した。社長は Space を「公開」と決めた。ところが `hf repos create sh23works/herz --type space --sdk docker --flavor cpu-basic` が 402 で断られた：**Docker と Gradio の Space は、無料の CPU でも PRO（有料）が要る**ようになっていた（無料なのは静的な Space だけ）。何も作られておらず、お金もかかっていない。置き場所を社長に決めてもらう（PRO／Mac の中継を続ける／ほかの無料の置き場所）。それまでは Mac での中継を続ける。
+  - **11/29 社長が「Macで続ける」と決めた。** 利用者が増えたら PRO（月 9 ドル）に移すか、もう一度考える。Space に上げるもの（`deploy/space/build`）と `hf auth login` はできているので、PRO にしたら `hf repos create` からすぐ続けられる。
